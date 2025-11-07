@@ -1,14 +1,5 @@
-Study Habit Optimizer
-
-# Ask for daily study data
-hours = float(input("How many hours did you study today? "))
-focus = int(input("Rate your focus from 1 (low) to 10 (high): "))
-
-# Calculate a simple productivity score
-score = hours * (focus / 10)
-
-# Give feedback based on your score
-if score >= 6:
-    print("Great job! You're studying effectively 👍")
-else:
-    print("Try setting smaller goals or reducing distractions 📚")
+name = input("Enter your name: ")
+hours_per_day = float(input("How many hours do you study per day? "))
+days = int(input("How many days did you study this week? "))
+total = hours_per_day * days
+print(f"{name}, you studied {total} hours this week!")
